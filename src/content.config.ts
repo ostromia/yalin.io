@@ -10,7 +10,11 @@ import { unified } from "unified";
 import { EXIT, visit } from "unist-util-visit";
 
 function mutateEntry(entry: DataEntry) {
-    const tree = unified().use(remarkParse).use(remarkMath).use(remarkMdx).parse(entry.body);
+    const tree = unified()
+        .use(remarkParse)
+        .use(remarkMath)
+        .use(remarkMdx)
+        .parse(entry.body);
 
     let first;
     visit(tree, "paragraph", (node) => {

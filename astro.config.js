@@ -1,11 +1,11 @@
-import { defineConfig, fontProviders } from "astro/config";
+import { unified } from "@astrojs/markdown-remark";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
-import { unified } from '@astrojs/markdown-remark';
+import { defineConfig, fontProviders } from "astro/config";
 
-import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import { remarkAlert } from "remark-github-blockquote-alert";
+import remarkMath from "remark-math";
 
 export default defineConfig({
     site: "https://yalin.io",
