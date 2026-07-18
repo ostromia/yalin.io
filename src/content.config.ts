@@ -9,6 +9,8 @@ import remarkParse from "remark-parse";
 import { unified } from "unified";
 import { EXIT, visit } from "unist-util-visit";
 
+// todo: include word count in frontmatter
+
 function mutateEntry(entry: DataEntry) {
     const tree = unified()
         .use(remarkParse)
