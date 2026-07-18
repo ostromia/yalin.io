@@ -19,3 +19,15 @@ body {
 code {
     font-family: var(--font-ubuntu-sans-mono);
 }
+
+@media (min-width: 501px) {
+    .mobile {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .desktop {
+        display: none;
+    }
+}

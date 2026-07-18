@@ -17,8 +17,11 @@ const writing = (await getCollection("writing")).sort((a, b) =>
     <ul>
         {writing.map((i) => (
             <li>
-                <code>
+                <code class="desktop">
                     <Time date={i.data.publicationDate} format="YYYY-MM" />
+                </code>
+                <code class="mobile">
+                    •
                 </code>
                 <a href={`/writing/${i.id}/`}>{i.data.title}</a>
             </li>
